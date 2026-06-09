@@ -1,0 +1,13 @@
+
+[theme]
+base = "dark"
+backgroundColor = "#0d0d0f"
+secondaryBackgroundColor = "#161618"
+primaryColor = "#E24B4A"
+textColor = "#f0efeb"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+ 
+baseRadius = "0.625rem"
+buttonRadius = "0.625rem"
+showWidgetBorder = true
+borderColor = "#2a2a2c"

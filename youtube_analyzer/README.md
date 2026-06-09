@@ -1,24 +1,25 @@
-# AGENTIC-AI
+# YouTube Video Analyzer
 
-A lightweight Python project for building agent-driven applications.
+This folder contains the YouTube analyzer README for the `youtube_video_analyzer.py` tool.
 
-## Project Files
+## What it does
 
-- `agent.py` - core agent logic
-- `Finance_agent.py` - finance domain-specific agent
-- `memory.py` - memory management utilities
-- `team.py` - team or agent orchestration logic
-- `ui.py` - Streamlit-based user interface
-- `youtube_video_analyzer.py` - YouTube video analysis tool
+- Analyzes YouTube video content and metadata
+- Extracts insights from video transcripts or linked content
+- Supports automation and agent-driven workflows for video analysis
+
+## Main file
+
+- `youtube_video_analyzer.py` - core analyzer logic for working with YouTube videos
 
 ## Usage
 
-Run the Streamlit UI:
+Run the analyzer directly with Python, or integrate it into the main app for video analysis tasks.
+
+Example:
 
 ```bash
-streamlit run ui.py
+python youtube_video_analyzer.py
 ```
 
-## Notes
-
-No code changes were made to the project structure in this update.
+> Note: This README is focused specifically on the YouTube analyzer component.
