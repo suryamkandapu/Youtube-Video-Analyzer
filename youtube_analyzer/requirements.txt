@@ -1,0 +1,6 @@
+streamlit
+agno==2.6.12
+groq
+python-dotenv
+youtube-transcript-api
+yt-dlp
